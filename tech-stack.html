@@ -82,6 +82,63 @@ dd{margin:0;font:400 16px/1.5 Jost,sans-serif;color:#505755;text-wrap:pretty}
 @media (max-width:560px){
  .row{grid-template-columns:1fr;gap:4px}
 }
+.bld{border-top:8px solid #161D1A;padding:56px 0 72px;scroll-margin-top:8px}
+.bld h2.bld-h{display:block;position:static;margin:0;max-width:860px;font:700 clamp(30px,4.7vw,48px)/1.05 Jost,sans-serif;letter-spacing:-0.03em;text-wrap:balance}
+.bld-bar{width:96px;height:6px;background:#EB5443;margin:24px 0 20px}
+.bld-lede{margin:0 0 36px;max-width:700px;font:400 19px/1.5 Jost,sans-serif;text-wrap:pretty}
+.bld-teams,.bld-people,.bld-engines,.bld-in,.bld-models{list-style:none;margin:0;padding:0}
+.bld-floor{display:grid;grid-template-columns:150px minmax(0,1fr);border:3px solid #161D1A;background:#F7F9F7}
+.bld-tag{padding:18px 14px 18px 16px;border-right:3px solid #161D1A}
+.bld-n{display:block;font:700 84px/0.9 Jost,sans-serif;letter-spacing:-0.04em}
+.bld-l{display:block;margin-top:10px;font:600 18px/1.15 Jost,sans-serif}
+.bld-s{display:block;margin-top:6px;font:400 15px/1.3 Jost,sans-serif;color:#505755}
+.bld-gap{height:24px;border-left:3px solid #161D1A;border-right:3px solid #161D1A;background-image:repeating-linear-gradient(90deg,#F0B323 0 3px,transparent 3px 44px);background-position:20px 0}
+.bld-scaf{background:transparent;border:2px solid #161D1A;border-top:2px dashed #161D1A;border-bottom:0}
+.bld-scaf .bld-tag{border-right:2px solid #161D1A}
+.bld-teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.bld-teams li{padding:16px 16px 18px;font:400 15px/1.35 Jost,sans-serif;color:#505755}
+.bld-figs{display:flex;align-items:flex-end;gap:4px;height:46px;padding-bottom:0;border-bottom:3px solid #161D1A;margin-bottom:9px}
+.bld-figs svg{flex:none}
+.bld-teams strong{display:block;font:600 17px/1.2 Jost,sans-serif;color:#161D1A}
+.bld-teams span.bld-own{display:block}
+.bld-teams span.bld-cnt{display:block;margin-top:3px;color:#161D1A}
+.bld-teams li.bld-council .bld-figs{border-bottom-color:#386C71}
+.bld-key{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 22px;padding:4px 16px 16px;font:400 15px/1.2 Jost,sans-serif;color:#505755}
+.bld-key span{display:flex;align-items:flex-end;gap:7px}
+.bld-people{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:16px 6px;padding:18px 12px 20px;text-align:center}
+.bld-people li{font:600 16px/1.15 Jost,sans-serif}
+.bld-ph{position:relative;width:84px;height:84px;margin:0 auto 7px;overflow:hidden}
+.bld-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;filter:saturate(0.65) contrast(1.04)}
+.bld-engines{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:22px 8px;padding:20px 12px 22px;text-align:center}
+.bld-engines li{font:600 16px/1.2 Jost,sans-serif}
+.bld-engines svg{display:block;margin:0 auto 6px}
+.bld-engines a{color:#161D1A;text-decoration-color:#386C71}
+.bld-engines a:hover{color:#EB5443}
+.bld-kept{display:block;margin-top:4px;font:400 15px/1.25 Jost,sans-serif;color:#505755}
+.bld-brain{background:#F0B323;margin:0 -14px;grid-template-columns:164px minmax(0,1fr)}
+.bld-brain .bld-tag a{color:#161D1A}
+.bld-brain .bld-s{color:#161D1A}
+.bld-map{position:relative;height:190px;overflow:hidden;background-color:#F0B323;background-image:repeating-linear-gradient(90deg,rgba(22,29,26,0.6) 0 1px,transparent 1px 47px),repeating-linear-gradient(90deg,rgba(22,29,26,0.24) 0 1px,transparent 1px 9.4px),repeating-linear-gradient(0deg,rgba(22,29,26,0.55) 0 1px,transparent 1px 30px),repeating-linear-gradient(0deg,rgba(22,29,26,0.22) 0 1px,transparent 1px 6px)}
+.bld-map svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.bld-dist{position:absolute;left:0;top:0;width:30%;height:100%;overflow:hidden;clip-path:polygon(0 0,60% 0,100% 100%,0 100%);background:#F0B323}
+.bld-dist i{position:absolute;left:-120px;top:-160px;width:520px;height:520px;transform:rotate(29deg);background-image:repeating-linear-gradient(90deg,rgba(22,29,26,0.55) 0 1px,transparent 1px 34px),repeating-linear-gradient(90deg,rgba(22,29,26,0.24) 0 1px,transparent 1px 8.5px),repeating-linear-gradient(0deg,rgba(22,29,26,0.5) 0 1px,transparent 1px 26px),repeating-linear-gradient(0deg,rgba(22,29,26,0.22) 0 1px,transparent 1px 6.5px)}
+.bld-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:3px solid #161D1A}
+.bld-in li{display:flex;align-items:center;gap:10px;padding:13px 16px;font:600 16px/1.25 Jost,sans-serif}
+.bld-in svg{flex:none}
+.bld-found{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 3px;padding:18px 3px 22px;border-bottom:3px solid #161D1A}
+.bld-found p{margin:0;padding:0 14px 0 16px;font:500 15px/1.3 Jost,sans-serif;color:#505755}
+.bld-models{display:flex;flex-wrap:wrap;gap:8px;padding:0 12px}
+.bld-models li{padding:10px 16px;border:1px solid #505755;background:#E4E8E6;font:500 16px/1 Jost,sans-serif}
+.bld-models li.bld-next{background:transparent;border-style:dashed}
+@media (max-width:720px){
+ .bld-floor,.bld-brain,.bld-found{grid-template-columns:1fr}
+ .bld-tag{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;border-right:0;border-bottom:3px solid #161D1A;padding:14px 14px 12px}
+ .bld-scaf .bld-tag{border-right:0;border-bottom:2px solid #161D1A}
+ .bld-n{font-size:60px}
+ .bld-l,.bld-s{margin-top:0}
+ .bld-brain{margin:0 -8px}
+ .bld-found p{padding:0 12px}
+}
 </style>
 <!-- unified-footer-head:start --><link rel="stylesheet" href="/footer.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@1,400&family=Jost:wght@400;500&display=swap"><style>.af{font:initial}</style><!-- unified-footer-head:end -->
 </head>
@@ -119,6 +176,100 @@ dd{margin:0;font:400 16px/1.5 Jost,sans-serif;color:#505755;text-wrap:pretty}
 </div>
 </div>
 </header>
+<section class="bld" id="the-build" aria-labelledby="bld-h">
+<div class="wrap">
+<p class="eyebrow">the whole build</p>
+<h2 class="bld-h" id="bld-h">Eight engineering teams. Eleven engines. Fourteen specialists. One brain.</h2>
+<div class="bld-bar"></div>
+<p class="bld-lede">Every leading AI model underneath. Everything we learn about your business, connected.</p>
+
+<div class="bld-floor bld-scaf">
+<div class="bld-tag"><span class="bld-n">8</span><span class="bld-l">engineering teams</span><span class="bld-s">people, still building</span></div>
+<div>
+<ul class="bld-teams">
+<li><span class="bld-figs"><svg aria-hidden="true" width="24" height="46" viewBox="0 0 24 46" style="margin-right:4px"><circle cx="12" cy="11" r="5" fill="#161D1A"/><path d="M5 10 A7 7 0 0 1 19 10 Z" fill="#F0B323" stroke="#161D1A" stroke-width="1.5"/><rect x="6" y="18" width="12" height="15" fill="#161D1A"/><rect x="6" y="33" width="5" height="13" fill="#161D1A"/><rect x="13" y="33" width="5" height="13" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="14" height="30" viewBox="0 0 14 30" style="margin-left:5px"><circle cx="7" cy="5" r="4" fill="#3FB3BB" stroke="#161D1A" stroke-width="1.5"/><path d="M3 5 H11" stroke="#161D1A" stroke-width="2"/><rect x="3" y="11" width="8" height="10" fill="#F7F9F7" stroke="#161D1A" stroke-width="1.5"/><path d="M4.5 21 V30 M9.5 21 V30" stroke="#161D1A" stroke-width="2"/></svg></span><strong>Head Engineer</strong><span class="bld-own">the whole build and the Brain</span><span class="bld-cnt">four coders and one blind reviewer</span></li>
+<li><span class="bld-figs"><svg aria-hidden="true" width="24" height="46" viewBox="0 0 24 46" style="margin-right:4px"><circle cx="12" cy="11" r="5" fill="#161D1A"/><path d="M5 10 A7 7 0 0 1 19 10 Z" fill="#F0B323" stroke="#161D1A" stroke-width="1.5"/><rect x="6" y="18" width="12" height="15" fill="#161D1A"/><rect x="6" y="33" width="5" height="13" fill="#161D1A"/><rect x="13" y="33" width="5" height="13" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="14" height="30" viewBox="0 0 14 30" style="margin-left:5px"><circle cx="7" cy="5" r="4" fill="#3FB3BB" stroke="#161D1A" stroke-width="1.5"/><path d="M3 5 H11" stroke="#161D1A" stroke-width="2"/><rect x="3" y="11" width="8" height="10" fill="#F7F9F7" stroke="#161D1A" stroke-width="1.5"/><path d="M4.5 21 V30 M9.5 21 V30" stroke="#161D1A" stroke-width="2"/></svg></span><strong>Principal Architect</strong><span class="bld-own">that every part fits one design</span><span class="bld-cnt">two coders and one blind reviewer</span></li>
+<li><span class="bld-figs"><svg aria-hidden="true" width="24" height="46" viewBox="0 0 24 46" style="margin-right:4px"><circle cx="12" cy="11" r="5" fill="#161D1A"/><path d="M5 10 A7 7 0 0 1 19 10 Z" fill="#F0B323" stroke="#161D1A" stroke-width="1.5"/><rect x="6" y="18" width="12" height="15" fill="#161D1A"/><rect x="6" y="33" width="5" height="13" fill="#161D1A"/><rect x="13" y="33" width="5" height="13" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="14" height="30" viewBox="0 0 14 30" style="margin-left:5px"><circle cx="7" cy="5" r="4" fill="#3FB3BB" stroke="#161D1A" stroke-width="1.5"/><path d="M3 5 H11" stroke="#161D1A" stroke-width="2"/><rect x="3" y="11" width="8" height="10" fill="#F7F9F7" stroke="#161D1A" stroke-width="1.5"/><path d="M4.5 21 V30 M9.5 21 V30" stroke="#161D1A" stroke-width="2"/></svg></span><strong>CX Engineer</strong><span class="bld-own">customer experience as marketing</span><span class="bld-cnt">two coders and one blind reviewer</span></li>
+<li><span class="bld-figs"><svg aria-hidden="true" width="24" height="46" viewBox="0 0 24 46" style="margin-right:4px"><circle cx="12" cy="11" r="5" fill="#161D1A"/><path d="M5 10 A7 7 0 0 1 19 10 Z" fill="#F0B323" stroke="#161D1A" stroke-width="1.5"/><rect x="6" y="18" width="12" height="15" fill="#161D1A"/><rect x="6" y="33" width="5" height="13" fill="#161D1A"/><rect x="13" y="33" width="5" height="13" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="14" height="30" viewBox="0 0 14 30" style="margin-left:5px"><circle cx="7" cy="5" r="4" fill="#3FB3BB" stroke="#161D1A" stroke-width="1.5"/><path d="M3 5 H11" stroke="#161D1A" stroke-width="2"/><rect x="3" y="11" width="8" height="10" fill="#F7F9F7" stroke="#161D1A" stroke-width="1.5"/><path d="M4.5 21 V30 M9.5 21 V30" stroke="#161D1A" stroke-width="2"/></svg></span><strong>Arkwright Engineer</strong><span class="bld-own">The Arkwright Engine</span><span class="bld-cnt">two coders and one blind reviewer</span></li>
+<li><span class="bld-figs"><svg aria-hidden="true" width="24" height="46" viewBox="0 0 24 46" style="margin-right:4px"><circle cx="12" cy="11" r="5" fill="#161D1A"/><path d="M5 10 A7 7 0 0 1 19 10 Z" fill="#F0B323" stroke="#161D1A" stroke-width="1.5"/><rect x="6" y="18" width="12" height="15" fill="#161D1A"/><rect x="6" y="33" width="5" height="13" fill="#161D1A"/><rect x="13" y="33" width="5" height="13" fill="#161D1A"/></svg><svg aria-hidden="true" width="14" height="30" viewBox="0 0 14 30" style="margin-left:5px"><circle cx="7" cy="5" r="4" fill="#3FB3BB" stroke="#161D1A" stroke-width="1.5"/><path d="M3 5 H11" stroke="#161D1A" stroke-width="2"/><rect x="3" y="11" width="8" height="10" fill="#F7F9F7" stroke="#161D1A" stroke-width="1.5"/><path d="M4.5 21 V30 M9.5 21 V30" stroke="#161D1A" stroke-width="2"/></svg></span><strong>CIE Engineer</strong><span class="bld-own">The Creative Intelligence Engine</span><span class="bld-cnt">one blind reviewer</span></li>
+<li><span class="bld-figs"><svg aria-hidden="true" width="24" height="46" viewBox="0 0 24 46" style="margin-right:4px"><circle cx="12" cy="11" r="5" fill="#161D1A"/><path d="M5 10 A7 7 0 0 1 19 10 Z" fill="#F0B323" stroke="#161D1A" stroke-width="1.5"/><rect x="6" y="18" width="12" height="15" fill="#161D1A"/><rect x="6" y="33" width="5" height="13" fill="#161D1A"/><rect x="13" y="33" width="5" height="13" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="14" height="30" viewBox="0 0 14 30" style="margin-left:5px"><circle cx="7" cy="5" r="4" fill="#3FB3BB" stroke="#161D1A" stroke-width="1.5"/><path d="M3 5 H11" stroke="#161D1A" stroke-width="2"/><rect x="3" y="11" width="8" height="10" fill="#F7F9F7" stroke="#161D1A" stroke-width="1.5"/><path d="M4.5 21 V30 M9.5 21 V30" stroke="#161D1A" stroke-width="2"/></svg></span><strong>Atlas Engineer</strong><span class="bld-own">The <span style="text-transform:none">MarkOps</span> Atlas</span><span class="bld-cnt">two coders and one blind reviewer</span></li>
+<li><span class="bld-figs"><svg aria-hidden="true" width="24" height="46" viewBox="0 0 24 46" style="margin-right:4px"><circle cx="12" cy="11" r="5" fill="#161D1A"/><path d="M5 10 A7 7 0 0 1 19 10 Z" fill="#F0B323" stroke="#161D1A" stroke-width="1.5"/><rect x="6" y="18" width="12" height="15" fill="#161D1A"/><rect x="6" y="33" width="5" height="13" fill="#161D1A"/><rect x="13" y="33" width="5" height="13" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="14" height="30" viewBox="0 0 14 30" style="margin-left:5px"><circle cx="7" cy="5" r="4" fill="#3FB3BB" stroke="#161D1A" stroke-width="1.5"/><path d="M3 5 H11" stroke="#161D1A" stroke-width="2"/><rect x="3" y="11" width="8" height="10" fill="#F7F9F7" stroke="#161D1A" stroke-width="1.5"/><path d="M4.5 21 V30 M9.5 21 V30" stroke="#161D1A" stroke-width="2"/></svg></span><strong>Bayesian Engineer</strong><span class="bld-own">Bayesian Analytical Engine</span><span class="bld-cnt">two coders and one blind reviewer</span></li>
+<li><span class="bld-figs"><svg aria-hidden="true" width="24" height="46" viewBox="0 0 24 46" style="margin-right:4px"><circle cx="12" cy="11" r="5" fill="#161D1A"/><path d="M5 10 A7 7 0 0 1 19 10 Z" fill="#F0B323" stroke="#161D1A" stroke-width="1.5"/><rect x="6" y="18" width="12" height="15" fill="#161D1A"/><rect x="6" y="33" width="5" height="13" fill="#161D1A"/><rect x="13" y="33" width="5" height="13" fill="#161D1A"/></svg><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg><svg aria-hidden="true" width="14" height="30" viewBox="0 0 14 30" style="margin-left:5px"><circle cx="7" cy="5" r="4" fill="#3FB3BB" stroke="#161D1A" stroke-width="1.5"/><path d="M3 5 H11" stroke="#161D1A" stroke-width="2"/><rect x="3" y="11" width="8" height="10" fill="#F7F9F7" stroke="#161D1A" stroke-width="1.5"/><path d="M4.5 21 V30 M9.5 21 V30" stroke="#161D1A" stroke-width="2"/></svg></span><strong>Boswell Engineer</strong><span class="bld-own">Boswell Engine</span><span class="bld-cnt">one coder and one blind reviewer</span></li>
+<li class="bld-council"><span class="bld-figs"><svg aria-hidden="true" width="46" height="46" viewBox="77 7 46 46"><circle cx="100" cy="30" r="17" fill="none" stroke="#161D1A" stroke-width="1.5"/><g fill="#F7F9F7" stroke="#161D1A" stroke-width="2"><circle cx="100" cy="13" r="5.5"/><circle cx="114.7" cy="21.5" r="5.5"/><circle cx="114.7" cy="38.5" r="5.5"/><circle cx="100" cy="47" r="5.5"/><circle cx="85.3" cy="38.5" r="5.5"/><circle cx="85.3" cy="21.5" r="5.5"/></g></svg></span><strong>The council</strong><span class="bld-own">Outside AI models that review the engineering work.</span></li>
+</ul>
+<p class="bld-key" style="margin:0"><span><svg aria-hidden="true" width="16" height="30" viewBox="0 0 24 46"><circle cx="12" cy="11" r="5" fill="#161D1A"/><path d="M5 10 A7 7 0 0 1 19 10 Z" fill="#F0B323" stroke="#161D1A" stroke-width="1.5"/><rect x="6" y="18" width="12" height="15" fill="#161D1A"/><rect x="6" y="33" width="5" height="13" fill="#161D1A"/><rect x="13" y="33" width="5" height="13" fill="#161D1A"/></svg>engineer</span><span><svg aria-hidden="true" width="12" height="30" viewBox="0 0 12 30"><circle cx="6" cy="4.5" r="3.5" fill="#161D1A"/><rect x="2" y="10" width="8" height="11" fill="#161D1A"/><rect x="2" y="21" width="3" height="9" fill="#161D1A"/><rect x="7" y="21" width="3" height="9" fill="#161D1A"/></svg>coder</span><span><svg aria-hidden="true" width="14" height="30" viewBox="0 0 14 30"><circle cx="7" cy="5" r="4" fill="#3FB3BB" stroke="#161D1A" stroke-width="1.5"/><path d="M3 5 H11" stroke="#161D1A" stroke-width="2"/><rect x="3" y="11" width="8" height="10" fill="#F7F9F7" stroke="#161D1A" stroke-width="1.5"/><path d="M4.5 21 V30 M9.5 21 V30" stroke="#161D1A" stroke-width="2"/></svg>blind reviewer</span></p>
+</div>
+</div>
+
+<div class="bld-floor">
+<div class="bld-tag"><span class="bld-n">14</span><span class="bld-l">AI specialists</span><span class="bld-s">the team you work with</span></div>
+<ul class="bld-people">
+<li><span class="bld-ph" style="display:block;background:#EB5443"><img src="assets/team/cut/sandy-hill.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Sandy<br>Hill</li>
+<li><span class="bld-ph" style="display:block;background:#3FB3BB"><img src="assets/team/cut/palesa-govender.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Palesa<br>Govender</li>
+<li><span class="bld-ph" style="display:block;background:#F0B323"><img src="assets/team/cut/phil-havermyer.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Phil<br>Havermyer</li>
+<li><span class="bld-ph" style="display:block;background:#EB5443"><img src="assets/team/cut/journey-snowden.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Journey<br>Snowden</li>
+<li><span class="bld-ph" style="display:block;background:#3FB3BB"><img src="assets/team/cut/maya-serrano.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Maya<br>Serrano</li>
+<li><span class="bld-ph" style="display:block;background:#F0B323"><img src="assets/team/cut/owen-park.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Owen<br>Park</li>
+<li><span class="bld-ph" style="display:block;background:#EB5443"><img src="assets/team/cut/nia-calder.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Nia<br>Calder</li>
+<li><span class="bld-ph" style="display:block;background:#F0B323"><img src="assets/team/cut/bruce-thirls.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Bruce<br>Thirls</li>
+<li><span class="bld-ph" style="display:block;background:#3FB3BB"><img src="assets/team/cut/lieke-de-groot.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Lieke<br>de Groot</li>
+<li><span class="bld-ph" style="display:block;background:#EB5443"><img src="assets/team/cut/candace-opal.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Candace<br>Opal</li>
+<li><span class="bld-ph" style="display:block;background:#3FB3BB"><img src="assets/team/cut/imani-brooks.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Imani<br>Brooks</li>
+<li><span class="bld-ph" style="display:block;background:#F0B323"><img src="assets/team/cut/evelyn-cho.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Evelyn<br>Cho</li>
+<li><span class="bld-ph" style="display:block;background:#EB5443"><img src="assets/team/cut/leandro-costa.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Leandro<br>Costa</li>
+<li><span class="bld-ph" style="display:block;background:#3FB3BB"><img src="assets/team/cut/rowan-ellis.webp" alt="" width="84" height="84" loading="lazy" decoding="async"></span>Rowan<br>Ellis</li>
+</ul>
+</div>
+<div class="bld-gap" aria-hidden="true"></div>
+
+<div class="bld-floor">
+<div class="bld-tag"><span class="bld-n">11</span><span class="bld-l">engines</span><span class="bld-s">each built for one job</span></div>
+<ul class="bld-engines">
+<li><svg aria-hidden="true" width="110" height="60" viewBox="0 0 96 52"><g fill="none" stroke="#161D1A" stroke-width="2"><path d="M8 50 H88"/><rect x="14" y="22" width="42" height="24" fill="#E4E8E6"/><path d="M56 27 L84 16 V50 L56 41 Z" fill="#F0B323"/><circle cx="25" cy="13" r="7" fill="#E4E8E6"/><circle cx="44" cy="13" r="7" fill="#E4E8E6"/><circle cx="25" cy="13" r="1.5" fill="#161D1A"/><circle cx="44" cy="13" r="1.5" fill="#161D1A"/></g></svg>The Creative Intelligence Engine<span class="bld-kept">kept by Bruce and Candace</span></li>
+<li><svg aria-hidden="true" width="110" height="60" viewBox="0 0 96 52"><g fill="none" stroke="#161D1A" stroke-width="2"><path d="M8 50 H88"/><path d="M12 38 L28 14 H86 L70 38 Z" fill="#E4E8E6"/><path d="M31 38 L47 14 M50 38 L66 14 M20 26 H78" stroke-width="1"/><path d="M24 38 V50 M66 38 V50"/><path d="M60 24 V10" stroke-width="1.5"/><circle cx="60" cy="9" r="4.5" fill="#EB5443"/></g></svg><a href="markops-atlas.html">The <span style="text-transform:none">MarkOps</span> Atlas</a><span class="bld-kept">kept by Bruce</span></li>
+<li><svg aria-hidden="true" width="110" height="60" viewBox="0 0 96 52"><g fill="none" stroke="#161D1A" stroke-width="2"><path d="M8 50 H88"/><rect x="14" y="8" width="68" height="38" fill="#E4E8E6"/><path d="M20 40 C36 40 38 22 48 22 C58 22 60 40 76 40" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M36 40 C44 40 45 13 49 13 C53 13 54 40 62 40" stroke="#386C71" stroke-width="2.5"/><path d="M20 40 H76" stroke-width="1"/></g></svg>Bayesian Analytical Engine<span class="bld-kept">kept by Imani</span></li>
+<li><svg aria-hidden="true" width="110" height="60" viewBox="0 0 96 52"><g fill="none" stroke="#161D1A" stroke-width="2"><path d="M8 50 H88"/><rect x="34" y="4" width="28" height="24" fill="#FFFFFF"/><path d="M39 11 H57 M39 22 H51" stroke-width="1.5"/><path d="M39 16.5 H57" stroke="#EB5443" stroke-width="2.5"/><rect x="18" y="26" width="60" height="7" fill="#161D1A"/><path d="M22 33 L16 50 H80 L74 33 Z" fill="#E4E8E6"/><path d="M28 39 H68 M26 44 H70" stroke-width="1.5" stroke-dasharray="3 3"/></g></svg><a href="https://atma.marketing/ernest-faulkner.html">Ernest-Faulkner</a></li>
+<li><svg aria-hidden="true" width="110" height="60" viewBox="0 0 96 52"><g fill="none" stroke="#161D1A" stroke-width="2"><path d="M8 50 H88"/><rect x="18" y="10" width="54" height="40" fill="#E4E8E6"/><path d="M36 10 V50 M54 10 V50 M18 23 H72 M18 36 H72" stroke-width="1.5"/><path d="M25 17 H29 M43 17 H47 M61 30 H65 M25 30 H29 M43 43 H47 M25 43 H29 M61 43 H65 M43 30 H47" stroke-width="2"/><circle cx="68" cy="16" r="9" fill="#3FB3BB"/><path d="M75 23 L84 32" stroke-width="3"/></g></svg><a href="https://boswell.atma.marketing/">Boswell Engine</a></li>
+<li><svg aria-hidden="true" width="110" height="60" viewBox="0 0 96 52"><g fill="none" stroke="#161D1A" stroke-width="2"><path d="M8 50 H88"/><rect x="10" y="6" width="56" height="34" fill="#E4E8E6"/><path d="M10 14 H66" stroke-width="1.5"/><path d="M15 28 H25 L29 19 L35 36 L41 22 L45 28 H61" stroke="#EB5443" stroke-width="2"/><path d="M38 40 V50 M28 50 H48"/><path d="M66 8 L86 3 V35 L66 40" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M72 14 H80 M72 20 H80 M72 26 H80" stroke-width="1"/></g></svg>UX Neuro Battery</li>
+<li><svg aria-hidden="true" width="110" height="60" viewBox="0 0 96 52"><g fill="none" stroke="#161D1A" stroke-width="2"><path d="M8 50 H88"/><rect x="22" y="6" width="52" height="8" fill="#161D1A"/><rect x="22" y="14" width="7" height="36" fill="#E4E8E6"/><rect x="67" y="14" width="7" height="36" fill="#E4E8E6"/><path d="M48 14 V18"/><rect x="37" y="18" width="22" height="13" fill="#EB5443"/><rect x="40" y="37" width="16" height="12" stroke-width="1.5" stroke-dasharray="3 3"/></g></svg>Assumption Annihilator</li>
+<li><svg aria-hidden="true" width="110" height="60" viewBox="0 0 96 52"><g fill="none" stroke="#161D1A" stroke-width="2"><path d="M8 50 H88"/><path d="M6 12 L28 21 V39 L6 48 Z" fill="#E4E8E6"/><rect x="28" y="21" width="42" height="18" fill="#F7F9F7"/><path d="M70 21 L90 14 V46 L70 39 Z" fill="#E4E8E6"/><path d="M32 26 H44 M32 30 H42 M32 34 H44 M58 26 H66 M60 30 H66 M58 34 H66" stroke-width="1"/><circle cx="51" cy="30" r="4.5" fill="#EB5443"/></g></svg>Mindstream Lab Psi</li>
+<li><svg aria-hidden="true" width="110" height="60" viewBox="0 0 96 52"><g fill="none" stroke="#161D1A" stroke-width="2"><path d="M8 50 H88"/><rect x="10" y="30" width="56" height="20" fill="#E4E8E6"/><circle cx="26" cy="20" r="11" fill="#E4E8E6"/><circle cx="50" cy="20" r="11" fill="#E4E8E6"/><circle cx="26" cy="20" r="3" fill="#F0B323"/><circle cx="50" cy="20" r="3" fill="#F0B323"/><path d="M66 32 H90 V46 H66" fill="#FFFFFF"/><path d="M73 36 V40 M78 36 V40" stroke-width="2.5"/></g></svg>The Ogilvy, Hopkins and i Copywriting Engine</li>
+<li><svg aria-hidden="true" width="110" height="60" viewBox="0 0 96 52"><g fill="none" stroke="#161D1A" stroke-width="2"><path d="M8 50 H88"/><rect x="14" y="12" width="8" height="38" fill="#E4E8E6"/><rect x="74" y="12" width="8" height="38" fill="#E4E8E6"/><path d="M14 12 H82" stroke-width="3"/><path d="M34 16 H62 V32 C62 41 55 46 48 49 C41 46 34 41 34 32 Z" fill="#3FB3BB"/><path d="M41 31 L46 37 L56 24" stroke-width="2.5"/></g></svg><a href="https://atma.marketing/compliance_engine.html">Regulatory Compliance Engine</a></li>
+<li><svg aria-hidden="true" width="110" height="60" viewBox="0 0 96 52"><g fill="none" stroke="#161D1A" stroke-width="2"><path d="M8 50 H88"/><circle cx="34" cy="28" r="19" stroke-width="6" stroke-dasharray="5 9.92"/><circle cx="34" cy="28" r="15" fill="#E4E8E6"/><circle cx="34" cy="28" r="5" fill="#EB5443"/><circle cx="72" cy="38" r="9" fill="#E4E8E6"/><circle cx="72" cy="38" r="2.5" fill="#161D1A"/><path d="M36 13 L74 29 M30 43 L70 47" stroke-width="1.5"/></g></svg><a href="arkwright.html">The Arkwright Engine</a><span class="bld-kept">kept by Bruce</span></li>
+</ul>
+</div>
+<div class="bld-gap" aria-hidden="true"></div>
+
+<div class="bld-floor bld-brain">
+<div class="bld-tag"><span class="bld-n">1</span><span class="bld-l"><a href="https://atma.marketing/atma_os.html"><span style="text-transform:none">AtmaOS</span></a>: the central brain</span><span class="bld-s">much more than AI</span></div>
+<div>
+<div class="bld-map" role="img" aria-label="A dense street map: thousands of fine lines and nodes, with a few routes picked out."><span class="bld-dist"><i></i></span><svg aria-hidden="true" viewBox="0 0 854 182" preserveAspectRatio="none"><g fill="none" stroke="#161D1A">
+<path d="M150 0 L250 182 M710 0 L640 182" stroke-width="2"/>
+<path d="M0 121 H238 L330 60 H640 L690 0" stroke-width="3"/>
+<path d="M210 182 L300 0 M0 44 L854 96 M430 0 L520 182 M0 160 L854 132" stroke-width="1.5"/>
+<rect x="352" y="68" width="118" height="44" fill="#EDF1EE" stroke-width="1.5"/>
+<path d="M376 68 C380 84 400 90 398 112 M430 68 C424 86 446 92 452 112" stroke-width="1"/>
+<circle cx="560" cy="120" r="26" stroke-width="1.5"/>
+<path d="M76 0 V44 H188 V90 H282 V182 M588 0 V60 H760 V132 H854 M470 90 H560 V182" stroke-width="2.5"/>
+</g>
+<g fill="#F7F9F7" stroke="#161D1A" stroke-width="2">
+<circle cx="76" cy="44" r="4"/><circle cx="188" cy="90" r="4"/><circle cx="282" cy="90" r="4"/><circle cx="238" cy="121" r="4"/><circle cx="330" cy="60" r="4"/><circle cx="470" cy="90" r="4"/><circle cx="560" cy="120" r="5"/><circle cx="588" cy="60" r="4"/><circle cx="640" cy="60" r="4"/><circle cx="760" cy="60" r="4"/><circle cx="760" cy="132" r="4"/><circle cx="430" cy="30" r="3"/><circle cx="520" cy="150" r="3"/><circle cx="120" cy="150" r="3"/><circle cx="700" cy="160" r="3"/><circle cx="30" cy="90" r="3"/><circle cx="812" cy="30" r="3"/>
+</g></svg></div>
+<ul class="bld-in" aria-label="What flows into the brain">
+<li><svg aria-hidden="true" width="30" height="20" viewBox="0 0 30 20"><path d="M0 10 H16" stroke="#161D1A" stroke-width="7"/><path d="M14 0 L30 10 L14 20 Z" fill="#161D1A"/></svg>Your own data, from onboarding</li>
+<li><svg aria-hidden="true" width="30" height="20" viewBox="0 0 30 20"><path d="M0 10 H16" stroke="#161D1A" stroke-width="7"/><path d="M14 0 L30 10 L14 20 Z" fill="#161D1A"/></svg>Research and academic papers</li>
+<li><svg aria-hidden="true" width="30" height="20" viewBox="0 0 30 20"><path d="M0 10 H16" stroke="#161D1A" stroke-width="7"/><path d="M14 0 L30 10 L14 20 Z" fill="#161D1A"/></svg>What the world is saying in your field</li>
+</ul>
+</div>
+</div>
+
+<div class="bld-found">
+<p>Frontier AI models, always the latest of each</p>
+<ul class="bld-models"><li>ChatGPT</li><li>Claude</li><li>DeepSeek</li><li>Kimi</li><li>Gemini</li><li>Mistral</li><li class="bld-next">the next one</li></ul>
+</div>
+
+</div>
+</section>
 <nav class="toc" aria-label="Layers">
 <div class="wrap"><ol>
 <li><a href="#languages-and-runtime"><span class="num">01</span>Languages and runtime</a></li>
